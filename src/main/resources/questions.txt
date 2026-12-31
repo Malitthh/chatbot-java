@@ -1,0 +1,18 @@
+# What the bot knows. One topic per line:
+#
+#   question ; the same question in other words | answer ; another answer
+#
+# The bot picks one of the answers by chance. Capital letters, spaces and the ? at the end don't matter.
+
+hi ; hello ; hey ; hola ; howdy ; ayubowan | Hi! ; Hello! ; Ayubowan!
+how are you ; how r u ; how are u | I'm fine, thank you. ; Doing well! ; Not bad.
+thank you ; thanks | You are welcome!
+good morning | Good morning!
+what is your name ; who are you | I am Travel Bot.
+
+What languages do Sri Lankans speak? ; languages | Sinhala and Tamil are the official languages. Many people also speak English.
+What currency is used in Sri Lanka? ; currency | The Sri Lankan rupee (LKR).
+What is the climate like in Sri Lanka? ; climate | Tropical and warm all year. The wind from the ocean makes it pleasant at the beach.
+What are the top things to do in Sri Lanka? ; adventures in Sri Lanka ; adventures | Climb Adam's Peak, take the train through the tea hills, and visit the Dambulla cave temples. ; Watch whales in Mirissa, climb the Sigiriya rock fortress, and see the temples of Kandy and the stilt fishermen near Galle.
+What is the average group size for the trip? ; group size | 20 people.
+What is the capital of France? | Paris.

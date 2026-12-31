@@ -1,0 +1,19 @@
+# Build output and reports
+target/
+test-output/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Local settings and system files
+.env
+.DS_Store
+Thumbs.db
+
+# Questions that the bot could not answer, written while it runs
+unknown-questions.txt
